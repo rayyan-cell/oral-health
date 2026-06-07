@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smile Gallery | Oral Health Lounge</title>
+    <meta name="description" content="Witness the transformative power of our dental care. Explore our gallery of smile transformations and patient success stories.">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#000000",
+                        "secondary": "#316763",
+                        "tertiary-fixed": "#ffdea5",
+                        "surface": "#f7f9fb",
+                        "background": "#f7f9fb",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-surface": "#191c1e",
+                        "on-surface-variant": "#45464d",
+                        "outline-variant": "#c6c6cd",
+                        "secondary-container": "#b5ede7",
+                        "on-secondary-container": "#376d69",
+                        "surface-dim": "#d8dadc"
+                    },
+                    fontFamily: {
+                        display: ["EB Garamond", "serif"],
+                        body: ["Hanken Grotesk", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #f7f9fb; }
+    </style>
+</head>
+<body class="font-body text-on-surface antialiased">
+    <!-- Navigation -->
+    <header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl transition-all duration-300 shadow-sm">
+        <div class="flex justify-between items-center px-6 md:px-16 py-4 w-full max-w-7xl mx-auto">
+            <a href="index.html" class="flex items-center gap-3 font-display text-2xl font-medium tracking-tight text-primary">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1EgNUIn0NqfWqwGuzSnEhzkF-UjUrPoNv5zi1tq-C5pPpchgDJmFAZTkS029IN5E-hruN5L8tC_TvxHZVXw4eRoyBgWoe_B7KjsvOJfHyJhc4A8tkeCfW2P54hXQLDRD0rNXI2kQI9eb1Ony-xZGqztXyUgj8jgYe4-csaVyAPHOgvbeqyLSx6eXo4P5xtYVaYycn8wJiA190tQun_JhPZpHjxuKf2DCh9EdqSJDEn5iMQ4TQRSaG3_-OGqR0VzhpZ7m0-Gh5cuE"
+                     alt="Oral Health Lounge Logo" class="h-10 w-auto rounded-full">
+                Oral Health Lounge
+            </a>
+            <nav class="hidden md:flex gap-8 items-center">
+                <a href="index.html" class="text-on-surface-variant hover:text-secondary transition-all duration-300">Home</a>
+                <a href="services.html" class="text-on-surface-variant hover:text-secondary transition-all duration-300">Services</a>
+                <a href="gallery.html" class="text-primary font-semibold border-b border-primary pb-1">Gallery</a>
+                <a href="safety.html" class="text-on-surface-variant hover:text-secondary transition-all duration-300">Safety</a>
+            </nav>
+            <a href="tel:03354399598" class="hidden md:inline-block bg-primary text-on-primary px-6 py-3 rounded hover:bg-secondary transition-colors duration-300">
+                Book Appointment
+            </a>
+            <button id="mobile-menu-btn" class="md:hidden text-primary">
+                <span class="material-symbols-outlined" style="font-size: 28px;">menu</span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-surface/95 backdrop-blur-xl mx-6 mt-2 rounded-lg overflow-hidden shadow-lg">
+            <div class="flex flex-col p-4 space-y-4">
+                <a href="index.html" class="text-on-surface-variant hover:text-secondary py-2">Home</a>
+                <a href="services.html" class="text-on-surface-variant hover:text-secondary py-2">Services</a>
+                <a href="gallery.html" class="text-primary font-semibold py-2">Gallery</a>
+                <a href="safety.html" class="text-on-surface-variant hover:text-secondary py-2">Safety</a>
+                <a href="tel:03354399598" class="bg-primary text-on-primary px-6 py-3 rounded text-center">
+                    Book Appointment
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-[100px]">
+        <!-- Hero Section -->
+        <section class="px-6 md:px-16 py-20 md:py-32 max-w-7xl mx-auto flex flex-col items-center text-center">
+            <h1 class="font-display text-4xl md:text-6xl text-primary max-w-3xl mb-6">Transforming Smiles, Restoring Confidence.</h1>
+            <p class="font-body text-lg md:text-xl text-on-surface-variant max-w-2xl mb-12">Explore our gallery of clinical excellence. Witness the meticulous care and advanced techniques that define the Oral Health Lounge experience.</p>
+        </section>
+
+        <!-- Cosmetic Transformations - Bento Grid -->
+        <section class="px-6 md:px-16 py-20 md:py-32 max-w-7xl mx-auto">
+            <div class="mb-12">
+                <h2 class="font-display text-3xl md:text-4xl text-primary mb-4">Cosmetic Transformations</h2>
+                <div class="h-px w-24 bg-secondary"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+                <!-- Large Feature -->
+                <div class="md:col-span-8 group overflow-hidden rounded-lg bg-white border border-outline-variant relative min-h-[400px]">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC5XnHkWgkkKmjlEhpJhT73rEjkxI3bzqbWkGwgpLs_PxpPFahIR-vHxDfjvMsjIChloT7Ccju2gmDTwMvdmN1iG1g5EjT2M4u_jVm1IkU-vf_kVDSOW3Y_reZppJY76y7FjdSxEFHD7NUlBXUC5Ld4qigLBMd7zBfjeZIxpe1scm8WiXwFtivJyGdcMazeBIvD6PqLW-88AddPI54XC_9rHJFv1cg7pPwJPb03qCbdELoJeKZfDO5Z1yf-EFvvZcQW3W5yqvHdaA"
+                         alt="Before and after clinical results" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent flex flex-col justify-end p-8">
+                        <span class="bg-secondary-container text-secondary text-xs px-3 py-1 rounded self-start mb-4 uppercase font-semibold">Veneers</span>
+                        <h3 class="font-display text-2xl text-on-primary">Complete Arch Restoration</h3>
+                    </div>
+                </div>
+
+                <!-- Small Features -->
+                <div class="md:col-span-4 flex flex-col gap-8">
+                    <div class="group overflow-hidden rounded-lg bg-white border border-outline-variant relative flex-1 min-h-[200px]">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCIDeYMupCypo7FphFvJUDlouJ_tAfRICVPn2nLbG4y76RjNTjJUivuh9Zk7VaY7X5yaiyZk2vj_G10Oecb2MYnZufjcLRWs2-SCE6Y-jfu4KX1KDuRFYBQuwueCYQEztGVJR5XFTu7-hgjFzg7-xdQiy4F1O8asavhIbZbD_v-RFSttV2IEI8XCo5U5sl6gwULyaRoMYnnnLJztISjFlRfFbG5WHJ5hCbYdSZV8ge5nLpAkYfNfaj9WXVLjyJsXJa48DfSKZ-KiY"
+                             alt="Teeth whitening concept" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary/70 to-transparent flex flex-col justify-end p-6">
+                            <h3 class="font-body text-lg text-on-primary font-medium">Professional Whitening</h3>
+                        </div>
+                    </div>
+                    <div class="group overflow-hidden rounded-lg bg-secondary relative flex-1 min-h-[200px] flex flex-col justify-center items-center text-center p-6 hover:bg-on-secondary-container transition-colors duration-300 cursor-pointer">
+                        <span class="material-symbols-outlined text-secondary-container mb-4" style="font-size: 40px; font-variation-settings: 'FILL' 0;">arrow_forward</span>
+                        <h3 class="font-display text-2xl text-on-primary mb-2">View Full Cosmetic Gallery</h3>
+                        <p class="text-secondary-container opacity-80">Explore 50+ transformations</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Restorative Success - Asymmetric Layout -->
+        <section class="px-6 md:px-16 py-20 md:py-32 bg-surface">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                    <div>
+                        <h2 class="font-display text-3xl md:text-4xl text-primary mb-4">Restorative Success</h2>
+                        <div class="h-px w-24 bg-secondary"></div>
+                    </div>
+                    <p class="text-on-surface-variant max-w-md mt-6 md:mt-0">Precision engineering meets biological harmony. Our restorative treatments are designed for longevity and natural aesthetics.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16">
+                    <!-- Item 1 -->
+                    <div class="flex flex-col">
+                        <div class="rounded-lg overflow-hidden border border-outline-variant mb-6 aspect-video relative group">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAm7yGtGjfKiazYF8afx33Nz7dpPPfrz72MV2rXVcrVxGrO6StIApB3mLX5UUyQarie-1F5T3T7dtDHArX0UA010jfZIUZr3Ixmsjl8Xx3gLdh4usV5yMIUrxySnn2TLWVHLZfBZpWMiKJ9sYbOyImlKzmNjlzkavbstFVtIddA7louOP606rl_E7HW7Jid-hreJh5G9wcCEoE9trF-m4O0Af8Q6dAwUwTOl3p88BFn3lUHLNiabxDKtUzoKLLoguUGaOcgU7agCMY"
+                                 alt="Clinical context with dental surgeon" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        </div>
+                        <div class="flex items-start justify-between">
+                            <div>
+                                <h3 class="font-body text-lg text-primary font-medium mb-1">Clinical Context & Care</h3>
+                                <p class="text-on-surface-variant">Expertise and precision in every procedure.</p>
+                            </div>
+                            <span class="material-symbols-outlined text-secondary">verified</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 (Offset) -->
+                    <div class="flex flex-col md:mt-24">
+                        <div class="rounded-lg overflow-hidden border border-outline-variant mb-6 aspect-square relative group">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAB461Q7gwWFcqOGqS6NQj6XZP0K5b9MMAdEMQaFQB4zCozZhyws2EfKHbpQdxtV3PlpW_3l67ciL3X1CAvHfzEQBf4FjzkBAwmwODyJgsDO8yixxcfryjwa6Ub-W_WfPW_xw1tr05yTDusjiLCGdpsTtO8LDeT3lk4S7wSADT7iRXxCoV9aFoo5j0qSPBaBRtvBkWS16U89Eon3WfgOJFG2kq-ivyzHeuxarO-uuaYwVlGi6bzpRbhZ6w8UpPc-3YobR5V7iSVKhQ"
+                                 alt="Dental implant hardware" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        </div>
+                        <div class="flex items-start justify-between">
+                            <div>
+                                <h3 class="font-body text-lg text-primary font-medium mb-1">Implant Architecture</h3>
+                                <p class="text-on-surface-variant">Foundation for permanent restoration.</p>
+                            </div>
+                            <span class="material-symbols-outlined text-secondary">verified</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Patient Stories - Glassmorphism Cards -->
+        <section class="px-6 md:px-16 py-20 md:py-32 max-w-7xl mx-auto relative overflow-hidden">
+            <!-- Decorative background element -->
+            <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-secondary/10 rounded-full blur-[120px] -z-10 translate-x-1/3 -translate-y-1/3"></div>
+
+            <div class="text-center mb-16 relative z-10">
+                <h2 class="font-display text-3xl md:text-4xl text-primary mb-4">Patient Stories</h2>
+                <div class="h-px w-24 bg-secondary mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative z-10">
+                <!-- Testimonial 1 -->
+                <div class="bg-white/80 backdrop-blur-md border border-outline-variant/50 rounded-lg p-8 flex flex-col shadow-lg">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-full overflow-hidden bg-surface-dim">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAYt5mx0iqFRmfKPwxqwMBX_C8iOewGLPTCI0E_Oc-MUnJdw6SvQCoK819zszPQcboRJNBJSjpCJBdyUMeMA2Rc78pKuwYCIvKOe6k4ZZCIvLq0x5KDnEGvFGXKjRnQm2_5D3OKxrEsnvdBdVm1f1x4z8-xbnsvW87fanvZUoKDQH-zbcxuztgJkJ6npv7nm8KB4dVs3w-4REBPUQiRRlXKqxi15H5f1Q4xqYNr3CazwPDjWWiU3j2m8B_e3vNmCAJpkUvHocMuh0"
+                                 alt="Sarah Jenkins" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-body text-lg text-primary font-medium">Sarah Jenkins</h4>
+                            <p class="text-xs text-on-surface-variant uppercase tracking-wider">Full Arch Restoration</p>
+                        </div>
+                    </div>
+                    <p class="text-on-surface-variant italic mb-6 flex-grow">"The level of care and precision at Oral Health Lounge is unparalleled. They didn't just fix my teeth; they restored my confidence to speak and smile freely in my professional life."</p>
+                    <div class="flex text-secondary">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white/80 backdrop-blur-md border border-outline-variant/50 rounded-lg p-8 flex flex-col shadow-lg md:-translate-y-8">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-full overflow-hidden bg-surface-dim">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqzrifkhAGj22ihgpfBMITf1Rp7ZAEYlGMQT7luXntvBTGqP6lnxDxPMKPjAWrVpLqS_-21_8Ej70nGCCzr_-SUoy0XkfucebEKbNAxwer8aB9VrEhiBiMVaqKFWtQ5Obi-vuwj4nTF7bxk6_zW5qUt5PM8N-QIqCE4tfqSOBkQXf_0kX4t-aCv3g4ilgIuB-a4HbRDyw3sbVjLARj3f7Lt14s2gy5XoTzu75bW0NTfmmabvh-GXvxey5USJUJYPQbAIaJOFQGylk"
+                                 alt="David Chen" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-body text-lg text-primary font-medium">David Chen</h4>
+                            <p class="text-xs text-on-surface-variant uppercase tracking-wider">Veneer Consultation</p>
+                        </div>
+                    </div>
+                    <p class="text-on-surface-variant italic mb-6 flex-grow">"Walking into the clinic feels like entering a high-end spa. The anxiety I usually associate with dental visits completely vanished. The results are incredibly natural."</p>
+                    <div class="flex text-secondary">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white/80 backdrop-blur-md border border-outline-variant/50 rounded-lg p-8 flex flex-col shadow-lg">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-full overflow-hidden bg-surface-dim">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDWUjvOanBbLJ1RrTapvdP2m5PZAAd8qohdBXazTPfOY3bYndXsERHzRuc1uHEnNKFjVYQAuzLT-zMN9W92JawCptoVKWmjvMxnDTkWZblugeokOkTz2CIi7z9hSqwM9ShS-V_2JfNrWNXe_27Wma5jra-XxkKq4zicRKmwaTFJew5t5D4AMgeKvFW31bujp_C-fBpu-VoCInAK-Rhu6U49oTHVc4L4vUSkouw_6v-604kvzNwFuZlqI53-3RgGM2E7dVmQW4oT2o"
+                                 alt="Elena Rodriguez" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-body text-lg text-primary font-medium">Elena Rodriguez</h4>
+                            <p class="text-xs text-on-surface-variant uppercase tracking-wider">Aesthetic Whitening</p>
+                        </div>
+                    </div>
+                    <p class="text-on-surface-variant italic mb-6 flex-grow">"The attention to detail is fantastic. The team made sure my whitening treatment was perfectly calibrated to suit my complexion. A truly bespoke experience."</p>
+                    <div class="flex text-secondary">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-outline-variant w-full mt-20">
+        <div class="flex flex-col md:flex-row justify-between items-center px-6 md:px-16 py-12 w-full max-w-7xl mx-auto">
+            <div class="mb-6 md:mb-0 text-center md:text-left">
+                <div class="font-display text-2xl text-primary mb-2">Oral Health Lounge</div>
+                <p class="text-on-surface">© 2024 Oral Health Lounge. 12-B, Main Allama Iqbal Road, Garhi Shahu, Lahore. 0335-4399598</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="#" class="text-on-surface-variant hover:text-secondary transition-colors">Privacy Policy</a>
+                <a href="#" class="text-on-surface-variant hover:text-secondary transition-colors">Terms of Service</a>
+                <a href="#" class="text-on-surface-variant hover:text-secondary transition-colors">Dental Wellness Blog</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

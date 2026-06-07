@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Oral Health Lounge</title>
+    <meta name="description" content="Explore our comprehensive dental services including cosmetic dentistry, restorative care, orthodontics, and general dentistry in Lahore.">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#000000",
+                        "secondary": "#316763",
+                        "tertiary-fixed": "#ffdea5",
+                        "surface": "#f7f9fb",
+                        "background": "#f7f9fb",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-surface": "#191c1e",
+                        "on-surface-variant": "#45464d",
+                        "outline-variant": "#c6c6cd",
+                        "secondary-container": "#b5ede7",
+                        "on-secondary-container": "#376d69"
+                    },
+                    fontFamily: {
+                        display: ["EB Garamond", "serif"],
+                        body: ["Hanken Grotesk", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased pt-24">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl transition-all duration-300 shadow-sm">
+        <div class="flex justify-between items-center px-6 md:px-16 py-4 max-w-7xl mx-auto">
+            <a href="index.html" class="flex items-center">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1EgNUIn0NqfWqwGuzSnEhzkF-UjUrPoNv5zi1tq-C5pPpchgDJmFAZTkS029IN5E-hruN5L8tC_TvxHZVXw4eRoyBgWoe_B7KjsvOJfHyJhc4A8tkeCfW2P54hXQLDRD0rNXI2kQI9eb1Ony-xZGqztXyUgj8jgYe4-csaVyAPHOgvbeqyLSx6eXo4P5xtYVaYycn8wJiA190tQun_JhPZpHjxuKf2DCh9EdqSJDEn5iMQ4TQRSaG3_-OGqR0VzhpZ7m0-Gh5cuE"
+                     alt="Oral Health Lounge" class="h-10 w-auto rounded">
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-on-surface-variant hover:text-secondary transition-colors">Home</a>
+                <a href="services.html" class="text-primary font-semibold border-b border-primary pb-1">Services</a>
+                <a href="gallery.html" class="text-on-surface-variant hover:text-secondary transition-colors">Gallery</a>
+                <a href="safety.html" class="text-on-surface-variant hover:text-secondary transition-colors">Safety</a>
+            </div>
+            <a href="tel:03354399598" class="hidden md:inline-flex bg-primary text-on-primary px-6 py-3 rounded hover:bg-secondary transition-colors duration-300">
+                Book Appointment
+            </a>
+            <button id="mobile-menu-btn" class="md:hidden text-primary p-2">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-surface/95 backdrop-blur-xl mx-6 mt-2 rounded-lg overflow-hidden shadow-lg">
+            <div class="flex flex-col p-4 space-y-4">
+                <a href="index.html" class="text-on-surface-variant hover:text-secondary py-2">Home</a>
+                <a href="services.html" class="text-primary font-semibold py-2">Services</a>
+                <a href="gallery.html" class="text-on-surface-variant hover:text-secondary py-2">Gallery</a>
+                <a href="safety.html" class="text-on-surface-variant hover:text-secondary py-2">Safety</a>
+                <a href="tel:03354399598" class="bg-primary text-on-primary px-6 py-3 rounded text-center">
+                    Book Appointment
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative w-full min-h-[60vh] flex items-center justify-center overflow-hidden bg-surface">
+        <div class="absolute inset-0 z-0">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdr4tt58RpFyIAMS_JNtAczpxcbOmyeP5VpliY-J6Q3NXcg9jGMs3oyp3hFdo4ixHTKpm1aopmG5ETVTMzi7_tqahru1UWOwnEg63tCKTm2RgVGcjFFMo4yz5FbskE9odw2ViTH4KdCmflYh0qSTiE_ztFN-b4dXAL3dj2m-XkLxp_UacP-RsRrMm4CsnXmYI65IKR4oifaA466kMpXDjPMbR7grg5tJMuagtZ180VQ3keT8DTSH9rxu4RHRd3Ku4ODbUptN0PTIg"
+                 alt="Modern Dental Clinic" class="w-full h-full object-cover opacity-40">
+            <div class="absolute inset-0 bg-gradient-to-b from-surface/50 to-surface"></div>
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-6 md:px-16 text-center mt-12">
+            <h1 class="font-display text-4xl md:text-6xl text-primary mb-6 max-w-4xl mx-auto">
+                World-Class Dental Care, <br class="hidden md:block"><span class="italic text-secondary">Tailored to You.</span>
+            </h1>
+            <p class="font-body text-lg md:text-xl text-on-surface-variant max-w-2xl mx-auto mb-10">
+                Experience a new standard of oral health in an environment designed for your comfort, precision, and peace of mind.
+            </p>
+            <a href="tel:03354399598" class="inline-flex bg-primary text-on-primary px-8 py-4 rounded hover:bg-secondary transition-colors duration-300">
+                Schedule Your Consultation
+            </a>
+        </div>
+    </header>
+
+    <!-- Services Section (Bento Grid) -->
+    <section class="py-20 md:py-32 max-w-7xl mx-auto px-6 md:px-16">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+            <!-- Cosmetic Dentistry (Large) -->
+            <div class="md:col-span-8 bg-white border border-outline-variant/30 rounded-xl overflow-hidden relative group">
+                <div class="absolute inset-0 bg-secondary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                <div class="p-8 md:p-12 h-full flex flex-col justify-between relative z-10">
+                    <div>
+                        <span class="inline-block bg-tertiary-fixed text-primary font-body text-xs px-3 py-1 rounded-full mb-6 uppercase tracking-widest font-semibold">Boutique</span>
+                        <h2 class="font-display text-3xl md:text-4xl text-primary mb-4">Cosmetic Dentistry</h2>
+                        <p class="text-on-surface-variant mb-8 max-w-md">Transform your confidence with our bespoke aesthetic treatments. We utilize advanced materials and techniques to craft natural, radiant smiles.</p>
+                        <ul class="space-y-3 text-on-surface">
+                            <li class="flex items-center"><span class="material-symbols-outlined text-secondary mr-3 text-[20px]">check</span> Professional Teeth Whitening</li>
+                            <li class="flex items-center"><span class="material-symbols-outlined text-secondary mr-3 text-[20px]">check</span> Porcelain Veneers</li>
+                            <li class="flex items-center"><span class="material-symbols-outlined text-secondary mr-3 text-[20px]">check</span> Complete Smile Makeovers</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Orthodontics (Tall) -->
+            <div class="md:col-span-4 bg-primary text-on-primary rounded-xl overflow-hidden relative group">
+                <div class="absolute inset-0">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAm7yGtGjfKiazYF8afx33Nz7dpPPfrz72MV2rXVcrVxGrO6StIApB3mLX5UUyQarie-1F5T3T7dtDHArX0UA010jfZIUZr3Ixmsjl8Xx3gLdh4usV5yMIUrxySnn2TLWVHLZfBZpWMiKJ9sYbOyImlKzmNjlzkavbstFVtIddA7louOP606rl_E7HW7Jid-hreJh5G9wcCEoE9trF-m4O0Af8Q6dAwUwTOl3p88BFn3lUHLNiabxDKtUzoKLLoguUGaOcgU7agCMY"
+                         alt="Orthodontics" class="w-full h-full object-cover opacity-40 mix-blend-luminosity">
+                </div>
+                <div class="p-8 h-full flex flex-col justify-end relative z-10">
+                    <h2 class="font-display text-3xl md:text-4xl mb-4 text-on-primary">Orthodontics</h2>
+                    <p class="text-white/90 mb-6">Achieve perfect alignment discreetly with modern orthodontic solutions tailored to adults and teens.</p>
+                    <ul class="space-y-3 text-on-primary border-t border-on-primary/20 pt-6">
+                        <li class="flex items-center"><span class="material-symbols-outlined text-tertiary-fixed mr-3 text-[20px]">arrow_forward</span> Invisible Clear Aligners</li>
+                        <li class="flex items-center"><span class="material-symbols-outlined text-tertiary-fixed mr-3 text-[20px]">arrow_forward</span> Precision Ceramic Braces</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Restorative Care (Square) -->
+            <div class="md:col-span-6 bg-white border border-outline-variant/30 rounded-xl p-8 md:p-12">
+                <span class="material-symbols-outlined text-secondary text-[40px] mb-6 block" style="font-variation-settings: 'FILL' 1;">dentistry</span>
+                <h2 class="font-display text-3xl md:text-4xl text-primary mb-4">Restorative Care</h2>
+                <p class="text-on-surface-variant mb-8">Rebuild structure and function with durable, lifelike restorations designed to blend seamlessly with your natural dentition.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="p-4 bg-surface rounded-lg">
+                        <strong class="block text-primary font-medium mb-1">Dental Implants</strong>
+                        <span class="text-sm text-on-surface-variant">Permanent replacement</span>
+                    </div>
+                    <div class="p-4 bg-surface rounded-lg">
+                        <strong class="block text-primary font-medium mb-1">Zirconia Crowns</strong>
+                        <span class="text-sm text-on-surface-variant">15,000 - 35,000 PKR</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- General Dentistry (Square) -->
+            <div class="md:col-span-6 bg-white border border-outline-variant/30 rounded-xl p-8 md:p-12">
+                <span class="material-symbols-outlined text-secondary text-[40px] mb-6 block" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+                <h2 class="font-display text-3xl md:text-4xl text-primary mb-4">General Dentistry</h2>
+                <p class="text-on-surface-variant mb-8">The foundation of lasting oral health. Comprehensive diagnostics and preventative care in a relaxing environment.</p>
+                <ul class="space-y-4 text-on-surface">
+                    <li class="flex justify-between items-center border-b border-outline-variant/20 pb-2">
+                        <span>Routine Checkups</span>
+                        <span class="material-symbols-outlined text-outline-variant text-[20px]">chevron_right</span>
+                    </li>
+                    <li class="flex justify-between items-center border-b border-outline-variant/20 pb-2">
+                        <div class="flex flex-col">
+                            <span>Deep Hygiene Scaling</span>
+                            <span class="text-sm text-on-surface-variant">4,000 - 8,000 PKR</span>
+                        </div>
+                        <span class="material-symbols-outlined text-outline-variant text-[20px]">chevron_right</span>
+                    </li>
+                    <li class="flex justify-between items-center border-b border-outline-variant/20 pb-2">
+                        <span>Digital Diagnostics</span>
+                        <span class="material-symbols-outlined text-outline-variant text-[20px]">chevron_right</span>
+                    </li>
+                    <li class="flex justify-between items-center border-b border-outline-variant/20 pb-2">
+                        <div class="flex flex-col">
+                            <span>Root Canal Treatment (RCT)</span>
+                            <span class="text-sm text-on-surface-variant">10,000 - 18,000 PKR</span>
+                        </div>
+                        <span class="material-symbols-outlined text-outline-variant text-[20px]">chevron_right</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety First Banner -->
+    <section class="py-16 md:py-24 bg-secondary text-on-secondary relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 md:px-16 relative z-10 flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <span class="inline-block bg-secondary-container text-on-secondary-container text-xs px-3 py-1 rounded-full mb-4 uppercase tracking-widest font-semibold">Protocol</span>
+                <h2 class="font-display text-3xl md:text-4xl mb-4">Rigorous Sterilization. <br>Uncompromising Safety.</h2>
+                <p class="text-white/90 max-w-lg mb-6">
+                    Your health is our ultimate priority. We exceed industry standards utilizing advanced Class B autoclave sterilization for all instrumentation, ensuring a pristine clinical environment for every procedure.
+                </p>
+                <div class="flex items-center space-x-4">
+                    <span class="material-symbols-outlined text-[32px] text-tertiary-fixed">verified_user</span>
+                    <span class="text-sm tracking-wider text-tertiary-fixed uppercase font-semibold">ISO Certified Process</span>
+                </div>
+            </div>
+            <div class="md:w-1/2 w-full rounded-xl overflow-hidden shadow-2xl">
+                <img src="https://lh3.googleusercontent.com/aida/AP1WRLstgNYrZCV3Wwn1PHSky12WDyo2Yb5INCPAaxOm03fVTvvd_sqZr19LKqH5p7cGFozcUi_saK_P0pmv5Q_WMpYPnpHcP_birqYeyOXcZmkxeLEIRNfkNM5wXbj2SNRU2qQ50K40lGhfXxAJqGpYphZAddUWtIbY8P08zOkRPknfq5eXyOUZiOuvanQajsyMCJw-Izh6NR29DyJ9KAnr4xs66fehMSJ51EKWyLthH1dwm8jLaNyh-U0EIts"
+                     alt="Clinical Services" class="w-full h-auto object-cover aspect-video">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-outline-variant w-full mt-20">
+        <div class="flex flex-col md:flex-row justify-between items-center px-6 md:px-16 py-12 w-full max-w-7xl mx-auto">
+            <div class="mb-6 md:mb-0 text-center md:text-left">
+                <a href="index.html" class="inline-block mb-4">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1EgNUIn0NqfWqwGuzSnEhzkF-UjUrPoNv5zi1tq-C5pPpchgDJmFAZTkS029IN5E-hruN5L8tC_TvxHZVXw4eRoyBgWoe_B7KjsvOJfHyJhc4A8tkeCfW2P54hXQLDRD0rNXI2kQI9eb1Ony-xZGqztXyUgj8jgYe4-csaVyAPHOgvbeqyLSx6eXo4P5xtYVaYycn8wJiA190tQun_JhPZpHjxuKf2DCh9EdqSJDEn5iMQ4TQRSaG3_-OGqR0VzhpZ7m0-Gh5cuE"
+                         alt="Oral Health Lounge" class="h-12 w-auto rounded">
+                </a>
+                <p class="text-sm text-on-surface opacity-70">© 2024 Oral Health Lounge. 12-B, Main Allama Iqbal Road, Garhi Shahu, Lahore. 0335-4399598</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="#" class="text-on-surface-variant hover:text-secondary transition-colors">Privacy Policy</a>
+                <a href="#" class="text-on-surface-variant hover:text-secondary transition-colors">Terms of Service</a>
+                <a href="#" class="text-on-surface-variant hover:text-secondary transition-colors">Dental Wellness Blog</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
